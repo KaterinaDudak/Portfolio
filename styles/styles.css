@@ -30,11 +30,10 @@ p {
   font-size: 34px;
 }
 /* ------- HEADER -------- */
-.header {
+.nav{
   padding: 28px 0;
   border-bottom: 1px solid #828282;
 }
-
 .menu {
   max-width: 496px;
   margin: 0 auto;
@@ -52,7 +51,7 @@ p {
   color: #828282;
 }
 .menu__link:hover {
-  color: #000;
+  font-weight: 700;
 }
 /* ---- HERO -------- */
 .hero {
@@ -176,6 +175,9 @@ p {
   color: #000;
   padding-inline: 357px;
 }
+.portfolio__descr:hover{
+  opacity: 0.5;
+}
 /* --- FOOTER ------- */
 .contacts {
   display: flex;
@@ -206,6 +208,10 @@ p {
   margin-bottom: 30px;
   cursor: pointer;
 }
+.button:hover{
+  background-color: #828282;
+  color: #000;
+}
 .soc1als {
   display: flex;
   justify-content: space-between;
@@ -215,6 +221,9 @@ p {
 }
 .soc1als__item {
   list-style: none;
+}
+.soc1als__link:hover{
+  opacity: 0.5;
 }
 .contacts__descr {
   font-weight: 400;
